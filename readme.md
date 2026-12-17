@@ -5,6 +5,12 @@
 > A modular, local-first AI assistant designed to understand,
 > reason, plan, remember, and interact with your computer.
 
+| JARVIS build | Platform | Stack | Pick this one for |
+|---|---|---|---|
+| [keshav-AI](https://github.com/spritampatel99-max/keshav-AI) | Windows desktop | Python · SQLite · HUD | Wake-word/clap activation, offline Wikipedia, Iron-Man HUD |
+| **jarvis-ai (this repo)** | Windows desktop | Python · Ollama + cloud fallback | Planner/executor agents, desktop automation |
+| [JARVIS-AI-MOBILE](https://github.com/spritampatel99-max/JARVIS-AI-MOBILE) | Android 11+ | Kotlin · Jetpack Compose | On-phone assistant, routines, screen tools |
+
 ---
 
 ## ✨ Overview
@@ -142,7 +148,7 @@ a confirm/cancel token exchange — never execute silently.
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/spritampatel99-max/J.A.R.V.I.S-AI.git
+git clone https://github.com/spritampatel99-max/jarvis-ai.git
 cd J.A.R.V.I.S-AI
 
 py -3.12 -m venv venv
